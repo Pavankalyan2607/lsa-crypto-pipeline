@@ -1,0 +1,18 @@
+2026-12-21 13:10:11,799 | INFO | CoinGecko API is reachable
+2026-12-21 13:10:13,218 | INFO | Fetched 100 records (page 1, GBP)
+2026-12-21 13:10:13,218 | INFO | Sleeping 3s before page 2
+2026-12-21 13:10:16,599 | INFO | Fetched 100 records (page 2, GBP)
+2026-12-21 13:10:16,599 | INFO | Record count OK: 200 of 200 expected
+2026-12-21 13:10:16,618 | INFO | Saved raw snapshot -> data\raw\markets_20261221T131016Z.json
+2026-12-21 13:11:25,029 | INFO | CoinGecko API is reachable
+2026-12-21 13:11:25,211 | INFO | Fetched 100 records (page 1, USD)
+2026-12-21 13:11:25,211 | INFO | Record count OK: 100 of 100 expected
+2026-12-21 13:11:25,223 | INFO | Saved raw snapshot -> data\raw\markets_20261221T131125Z.json
+2026-12-21 13:21:07,984 | INFO | CoinGecko API is reachable
+2026-12-21 13:21:08,196 | INFO | Fetched 100 records (page 1, USD)
+2026-12-21 13:21:08,196 | INFO | Record count OK: 100 of 100 expected
+2026-12-21 13:21:08,202 | INFO | Saved raw snapshot -> data\raw\markets_20261221T132108Z.json
+2026-12-21 13:29:51,063 | INFO | CoinGecko API is reachable
+2026-12-21 13:29:51,404 | INFO | Fetched 100 records (page 1, USD)
+2026-12-21 13:29:51,404 | INFO | Record count OK: 100 of 100 expected
+2026-12-21 13:29:51,427 | INFO | Saved raw snapshot -> data\raw\markets_20261221T132951Z.json
